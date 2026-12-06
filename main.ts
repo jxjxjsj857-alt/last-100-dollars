@@ -2,6 +2,9 @@
 // Writes one line (233 characters) to /output/entry.txt.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
+// The $100 splits into three concrete buys: $45 of gas, $40 of groceries,
+// and $15 of flowers — each named with its amount so the line says exactly
+// what the money is spent on and why, in plain words, in one read.
 const line =
   "I'd spend my last $100 on $45 of gas, $40 of groceries, and $15 of flowers for my mom — because gas gets me to work, groceries get me through the week, and she's the only person who ever gave me everything and asked for nothing back.";
 
